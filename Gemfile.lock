@@ -170,7 +170,7 @@ GEM
       win32ole
     terminal-table (4.0.0)
       unicode-display_width (>= 1.1.1, < 4)
-    timecop (0.9.11)
+    timecop (0.9.12)
     tsort (0.2.0)
     unicode-display_width (3.3.0)
       unicode-emoji (~> 4.3)
